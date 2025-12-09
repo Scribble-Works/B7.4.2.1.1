@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Likelihood Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen">
+        <h1>Likelihood of Events Quiz</h1>
+        <p class="subtitle">Impossible • Possible • Certain</p>
+        <div class="instructions">
+            <p>You'll be given 10 questions about real-life events.</p>
+            <p>Select whether each event is <strong>Impossible</strong>, <strong>Possible</strong>, or <strong>Certain</strong>.</p>
+        </div>
+        <button id="start-btn" class="btn">Start Game</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen hidden">
+        <div class="header">
+            <div class="score">Question: <span id="question-count">1</span>/10</div>
+        </div>
+        
+        <div class="question-container">
+            <h2 id="question-text">Question will appear here</h2>
+            <div class="options">
+                <button class="option-btn" data-choice="impossible">Impossible</button>
+                <button class="option-btn" data-choice="possible">Possible</button>
+                <button class="option-btn" data-choice="certain">Certain</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="game-over-screen" class="screen hidden">
+        <h1>Game Complete!</h1>
+        <div class="result">
+            <p>You answered <span id="score"></span> out of 10 questions correctly!</p>
+            <div class="feedback" id="feedback-message"></div>
+        </div>
+        <button id="restart-btn" class="btn">Play Again</button>
+    </div>
+
+    <!-- Sound Effects -->
+    <audio id="correctSound" src="assets/brass-fanfare-reverberated-146263.mp3"></audio>
+    <audio id="incorrectSound" src="assets/cartoon-fail-trumpet-278822.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
