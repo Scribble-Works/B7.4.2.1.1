@@ -59,6 +59,51 @@ h1 {
     margin-bottom: 25px;
 }
 
+/* Learning Objective Section */
+.objective {
+    background-color: #e3f2fd;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    color: #0277bd;
+    text-align: left;
+}
+
+.objective h2 {
+    color: #01579b;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+/* Game Rules Section */
+.rules {
+    background-color: #e3f2fd;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    color: #0277bd;
+    text-align: left;
+}
+
+.rules h2 {
+    color: #01579b;
+    margin-bottom: 12px;
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+.rules ol {
+    padding-left: 20px;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.rules li {
+    margin: 8px 0;
+}
+
+/* Original Instructions (kept for backward compatibility) */
 .instructions {
     background-color: #e3f2fd;
     padding: 20px;
@@ -196,6 +241,14 @@ h1 {
     
     h1 {
         font-size: 2rem;
+    }
+    
+    .objective, .rules {
+        padding: 15px;
+    }
+    
+    .rules ol {
+        padding-left: 15px;
     }
     
     #question-text {
